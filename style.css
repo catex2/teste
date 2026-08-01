@@ -1,0 +1,143 @@
+body{
+    background-color: #f1f5f9;
+}
+
+h1{
+    border: 1px solid black;
+    padding: 10px;
+    background-color: lightgreen;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h2{
+    border: 1px solid black;
+    padding: 10px;
+    background-color: lightblue;
+    border-radius: 10px;
+    text-align: center;
+}
+
+h3{
+    border: 1px solid black;
+    padding: 10px;
+    background-color: #8a9a86;
+    border-radius: 10px;
+    text-align: center;
+}
+
+a{
+    display: inline-block;
+    background-color: #007bff;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: bold;
+    padding: 12px 24px;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+a:active {
+    transform: translateY(0);
+}
+
+hr{
+    border: none;
+    height: 4px;
+    background: linear-gradient(90deg, #ff7e5f, #feb47b);
+    margin: 30px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.box-centralizada {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Espaçamento entre os elementos */
+    margin-top: 20px; /* Espaçamento superior */
+}
+
+.box-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Espaçamento entre os elementos */
+    margin-top: 20px; /* Espaçamento superior */
+}
+
+.box-centro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Espaçamento entre os elementos */
+    margin-top: 20px; /* Espaçamento superior */
+}
+
+.Youtube{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Espaçamento entre os elementos */
+    margin-top: 20px; /* Espaçamento superior */
+}
+
+.poki{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Espaçamento entre os elementos */
+    margin-top: 20px; /* Espaçamento superior */
+}
+
+.ashuni{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Espaçamento entre os elementos */
+    margin-top: 20px; /* Espaçamento superior */
+}
+
+.astral{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Espaçamento entre os elementos */
+    margin-top: 20px; /* Espaçamento superior */
+}
+
+.CMclient{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; /* Espaçamento entre os elementos */
+    margin-top: 20px; /* Espaçamento superior */
+}
